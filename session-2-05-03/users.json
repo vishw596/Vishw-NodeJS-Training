@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "John doe",
+        "email": "johndoe@gmail.com",
+        "age": 34,
+        "city": "Chicago"
+    },
+    {
+        "id": 3,
+        "name": "Louis Pearson",
+        "email": "louis123@gmail.com",
+        "age": 30,
+        "city": "California"
+    },
+    {
+        "id": 4,
+        "name": "Mike Ross",
+        "email": "mike.ross@example.com",
+        "age": 24,
+        "city": "Rajkot"
+    },
+    {
+        "id": 5,
+        "name": "Kunal Desai",
+        "email": "kunal.desai@example.com",
+        "age": 30,
+        "city": "Mumbai"
+    },
+    {
+        "id": 7,
+        "name": "Alex",
+        "email": "alex@example.com",
+        "age": 34,
+        "city": "Mumbai"
+    },
+    {
+        "id": 8,
+        "name": "Bob",
+        "email": "bob1234@example.com",
+        "age": 22,
+        "city": "Mumbai"
+    }
+]
